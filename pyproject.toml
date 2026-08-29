@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tier9-controlled-ai-workflow"
+version = "0.1.0"
+description = "A minimal reference implementation for controlled AI workflow delivery"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Tier9AI" }]
+keywords = ["ai-governance", "human-in-the-loop", "evaluation", "audit-logging"]
+dependencies = []
+
+[project.scripts]
+tier9-workflow = "tier9_workflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

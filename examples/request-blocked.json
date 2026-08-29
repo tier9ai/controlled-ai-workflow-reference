@@ -1,0 +1,11 @@
+{
+  "request_id": "demo-002",
+  "task_type": "summarize",
+  "requester": "demo.user@tier9ai.com",
+  "data_classification": "restricted",
+  "input_text": "This request demonstrates a classification that policy blocks before provider invocation.",
+  "metadata": {
+    "purpose": "negative-path-demo"
+  }
+}
+

@@ -1,0 +1,8 @@
+{
+  "request_id": "demo-001",
+  "decision": "approved",
+  "approver": "alex.reviewer@tier9ai.com",
+  "reason": "Approved for the local deterministic demonstration.",
+  "decided_at": "2026-08-29T14:30:00Z"
+}
+

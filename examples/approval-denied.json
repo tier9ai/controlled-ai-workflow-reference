@@ -1,0 +1,8 @@
+{
+  "request_id": "demo-001",
+  "decision": "denied",
+  "approver": "alex.reviewer@tier9ai.com",
+  "reason": "Example denial used to verify that provider execution is skipped.",
+  "decided_at": "2026-08-29T14:30:00Z"
+}
+

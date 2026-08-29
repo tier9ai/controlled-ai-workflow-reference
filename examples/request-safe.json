@@ -1,0 +1,12 @@
+{
+  "request_id": "demo-001",
+  "task_type": "summarize",
+  "requester": "demo.user@tier9ai.com",
+  "data_classification": "internal",
+  "input_text": "The operations team wants a short summary of its proposed support triage workflow. Incoming requests are categorized by urgency and product area. High-risk recommendations require a named reviewer before they can be released. Every decision should produce an audit event without storing the original customer message.",
+  "metadata": {
+    "business_owner": "Support Operations",
+    "purpose": "reference-demo"
+  }
+}
+

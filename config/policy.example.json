@@ -1,0 +1,25 @@
+{
+  "policy": {
+    "allowed_task_types": [
+      "summarize",
+      "classify",
+      "draft_response"
+    ],
+    "blocked_classifications": [
+      "restricted"
+    ],
+    "blocked_terms": [
+      "api_key=",
+      "-----begin private key-----"
+    ],
+    "human_approval_required": true,
+    "max_input_chars": 4000
+  },
+  "evaluation": {
+    "blocked_terms": [
+      "DEMO_UNSAFE_OUTPUT"
+    ],
+    "max_output_chars": 1200,
+    "required_prefix": "DEMO OUTPUT"
+  }
+}
