@@ -1,5 +1,11 @@
 # Controlled AI Workflow Reference
 
+**Human Approval and Audit Controls for AI Workflows**
+
+An analyst submits a new request with approval for an older one. The workflow stops before calling the provider. With matching approval, the output still must pass validation and audit checks before release.
+
+[Try the interactive scenario](https://www.tier9ai.com/projects/controlled-ai-workflow-reference) · [Explore the six enterprise delivery projects](https://www.tier9ai.com/projects)
+
 A small, runnable reference implementation of the control path around an AI-enabled workflow. It demonstrates how a request can move through deterministic intake policy, explicit human approval, a replaceable provider adapter, pre-release evaluation, and content-minimizing audit logging.
 
 The default provider is local and deterministic. It makes no network calls, needs no API key, and is intentionally **not** presented as an AI model. That keeps the control behavior observable and reproducible.
